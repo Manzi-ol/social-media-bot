@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-social-media-bot"
+version = "0.1.0"
+description = "manzi-social-media-bot"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+social-media-bot = "social_media_bot.main:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/social-media-bot"
+Releases = "https://github.com/Manzi-ol/social-media-bot/releases"
+
+[tool.setuptools]
+packages = ["social_media_bot"]
